@@ -1,0 +1,40 @@
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 5%;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 68px;
+}
+
+.logo {
+  font-family: var(--font-display); font-size: 22px; font-weight: 700;
+  background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; text-decoration: none;
+}
+
+.dot { color: var(--orange); -webkit-text-fill-color: var(--orange); }
+
+.links {
+  display: flex; align-items: center; gap: 2rem; list-style: none;
+}
+
+.links a {
+  text-decoration: none; color: var(--text); font-size: 15px; font-weight: 500;
+  transition: color .2s;
+}
+
+.links a:hover, .links a.active { color: var(--purple); }
+
+.ctaBtn {
+  background: var(--grad); color: white; padding: 9px 22px;
+  border-radius: 50px; font-size: 14px; font-weight: 600;
+  text-decoration: none; border: none; cursor: pointer; transition: opacity .2s;
+}
+
+.ctaBtn:hover { opacity: .88; }
+
+@media (max-width: 768px) {
+  .links { display: none; }
+}

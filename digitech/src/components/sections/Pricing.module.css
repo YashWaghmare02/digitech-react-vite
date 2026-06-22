@@ -1,0 +1,45 @@
+.section { background: var(--light); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 3rem; }
+
+.card {
+  background: white; border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 32px 28px;
+  position: relative; transition: transform .25s, box-shadow .25s;
+}
+.card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.featured { border-color: var(--purple); background: var(--dark); }
+
+.badge {
+  position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+  background: var(--grad); color: white; font-size: 12px; font-weight: 700;
+  padding: 4px 18px; border-radius: 50px; white-space: nowrap;
+}
+
+.tier { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; margin-bottom: .5rem; }
+.featured .tier { color: #A78BFA; }
+
+.price { font-family: var(--font-display); font-size: 42px; font-weight: 700; color: var(--text); margin-bottom: .25rem; }
+.featured .price { color: white; }
+.price sup { font-size: 22px; font-weight: 600; vertical-align: top; margin-top: 10px; }
+.price sub { font-size: 14px; color: var(--muted); font-weight: 400; }
+
+.desc { color: var(--muted); font-size: 14px; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
+.featured .desc { border-color: rgba(255,255,255,.1); }
+
+.features { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 2rem; }
+.features li { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text); }
+.featured .features li { color: #E4E4E7; }
+.check { width: 18px; height: 18px; border-radius: 50%; background: #ECFDF5; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #059669; flex-shrink: 0; }
+.featured .check { background: rgba(124,58,237,.3); color: #C4B5FD; }
+
+.btn {
+  width: 100%; padding: 13px; border-radius: 50px; font-size: 15px; font-weight: 600;
+  text-align: center; cursor: pointer; transition: .2s; display: block;
+  text-decoration: none; border: none;
+}
+.btnOutline { background: transparent; color: var(--purple); border: 2px solid var(--purple); }
+.btnOutline:hover { background: var(--purple-light); }
+.btnSolid { background: var(--grad); color: white; box-shadow: 0 4px 16px rgba(124,58,237,.35); }
+.btnSolid:hover { opacity: .9; }
+
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }

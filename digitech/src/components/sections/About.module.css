@@ -1,0 +1,28 @@
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+
+.features { margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.feature { display: flex; align-items: flex-start; gap: 12px; }
+.dot { width: 20px; height: 20px; border-radius: 50%; background: var(--grad); flex-shrink: 0; margin-top: 3px; }
+.feature strong { font-weight: 600; font-size: 15px; display: block; }
+.feature span { color: var(--muted); font-size: 14px; }
+
+.orgChart { background: var(--light); border-radius: var(--radius-lg); padding: 2rem; }
+.orgTitle { font-family: var(--font-display); font-weight: 700; font-size: 16px; text-align: center; margin-bottom: 1.5rem; color: var(--text); }
+.orgLevel { display: flex; justify-content: center; gap: 12px; margin-bottom: 16px; }
+.wrap { flex-wrap: wrap; }
+
+.orgCard {
+  background: white; border: 1.5px solid var(--border);
+  border-radius: var(--radius); padding: 12px 16px; text-align: center;
+  min-width: 100px; transition: border-color .2s;
+}
+.orgCard:hover { border-color: var(--purple); }
+.ceo { background: var(--grad) !important; border: none !important; }
+.ceo .orgName, .ceo .orgRole { color: white !important; }
+
+.orgName { font-weight: 700; font-size: 13px; }
+.orgRole { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+.connector { width: 1px; height: 20px; background: var(--border); margin: 0 auto; }
+
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; gap: 2.5rem; } }

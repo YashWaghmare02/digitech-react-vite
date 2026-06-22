@@ -1,0 +1,6 @@
+.section { background: var(--grad); }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.item { text-align: center; }
+.num { font-family: var(--font-display); font-size: clamp(36px,4vw,52px); font-weight: 700; color: white; line-height: 1; margin-bottom: .4rem; }
+.label { color: rgba(255,255,255,.75); font-size: 15px; }
+@media (max-width: 768px) { .grid { grid-template-columns: repeat(2, 1fr); } }

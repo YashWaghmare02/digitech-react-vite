@@ -1,0 +1,45 @@
+.section { background: var(--dark); }
+.tag { display: inline-block; background: rgba(124,58,237,.2); color: #C4B5FD; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 50px; margin-bottom: 1rem; }
+.title { color: white !important; margin-bottom: .75rem; }
+.sub { color: #71717A !important; margin-bottom: 2rem; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; margin-top: 3rem; align-items: start; }
+
+.infoList { display: flex; flex-direction: column; gap: 1.5rem; }
+.infoItem { display: flex; align-items: flex-start; gap: 14px; }
+.infoIcon {
+  width: 44px; height: 44px; border-radius: 12px;
+  background: rgba(124,58,237,.2); display: flex; align-items: center;
+  justify-content: center; font-size: 20px; flex-shrink: 0;
+}
+.infoItem h5 { color: white; font-weight: 600; font-size: 15px; }
+.infoItem p { color: #71717A; font-size: 14px; margin-top: 2px; }
+
+.form { display: flex; flex-direction: column; gap: 16px; }
+.formRow { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.formGroup { display: flex; flex-direction: column; gap: 7px; }
+.formGroup label { font-size: 13px; font-weight: 500; color: #A1A1AA; }
+
+.input {
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--radius); padding: 12px 16px; color: white; font-size: 14px;
+  font-family: var(--font); transition: border-color .2s; outline: none; width: 100%;
+}
+.input::placeholder { color: #52525B; }
+.input:focus { border-color: var(--purple); }
+textarea.input { resize: vertical; min-height: 110px; }
+.select { appearance: none; cursor: pointer; }
+
+.submitBtn {
+  background: var(--grad); color: white; padding: 14px; border: none;
+  border-radius: 50px; font-size: 15px; font-weight: 600;
+  cursor: pointer; transition: opacity .2s, transform .2s;
+  font-family: var(--font);
+}
+.submitBtn:hover { opacity: .9; transform: translateY(-1px); }
+.submitted { background: linear-gradient(135deg, #059669, #10B981) !important; cursor: default; }
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .formRow { grid-template-columns: 1fr; }
+}
